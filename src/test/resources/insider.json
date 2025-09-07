@@ -1,0 +1,52 @@
+[
+  {
+    "key": "companyMenu",
+    "type": "xpath",
+    "value": "  //a[contains(@id,'navbarDropdownMenuLink') and normalize-space(text())='Company']"
+  },
+  {
+    "key": "careersMenu",
+    "type": "xpath",
+    "value": "//a[contains(@class,'dropdown-sub') and normalize-space(text())='Careers']"
+  },
+  {
+    "key": "locationTitle",
+    "type": "xpath",
+    "value": "//h3[normalize-space(text())='Our Locations']"
+  },
+  {
+    "key": "teamTitle",
+    "type": "xpath",
+    "value": "//h3[normalize-space(text())='Find your calling']"
+  },
+  {
+    "key": "lifeAtInsiderTitle",
+    "type": "xpath",
+    "value": "//h2[normalize-space(text())='Life at Insider']"
+  },
+  {
+    "key": "seeAllQAJobsButton",
+    "type": "xpath",
+    "value": "//a[normalize-space(text())='See all QA jobs']"
+  },
+  {
+    "key": "locationFilter",
+    "type": "xpath",
+    "value": "//span[@id='select2-filter-by-location-container']"
+  },
+  {
+    "key": "departmentFilter",
+    "type": "xpath",
+    "value": "//span[@id='select2-filter-by-department-container']"
+  },
+  {
+    "key": "openPositionInfoBox",
+    "type": "xpath",
+    "value": "//p[contains(@class,'position-title') and normalize-space(text())='Senior Software Quality Assurance Engineer']"
+  },
+  {
+    "key": "viewRoleButton",
+    "type": "xpath",
+    "value": "//div[@class='position-list-item-wrapper bg-light'][.//p[@class='position-title font-weight-bold' and normalize-space(text())='Senior Software Quality Assurance Engineer']]//a[normalize-space(text())='View Role']"
+  }
+]

@@ -1,0 +1,29 @@
+1. Visit https://useinsider.com/ and check Insider home page is opened or not
+2. Select the “Company” menu in the navigation bar, select “Careers” and check Career
+page, its Locations, Teams, and Life at Insider blocks are open or not
+3. Go to https://useinsider.com/careers/quality-assurance/, click “See all QA jobs”, filter
+jobs by Location: “Istanbul, Turkey”, and Department: “Quality Assurance”, check the
+presence of the job list
+4. Check that all jobs’ Position contains “Quality Assurance”, Department contains
+“Quality Assurance”, and Location contains “Istanbul, Turkey”
+5. Click the “View Role” button and check that this action redirects us to the Lever
+Application form page
+Requirements:
+➔ A test case should be written using any programming language and
+framework (Python or Java + Selenium would be preferable)
+➔ No BDD(Cucumber, Quantum, Codeception, etc.) frameworks are allowed
+➔ The screenshot should be taken if the test fails one of the steps
+➔ The test case should be able to run in Chrome and Firefox browsers and
+ensure that the browser is parametrically changeable.
+➔ Test code should fully meet POM requirements
+
+
+1-https://useinsider.com/ a git ve sayfanın acıldıgını kontrol et. driver title da insider gecmesini kontrol etmek yeterli olur.
+2-companyMenu a hover ile gel ve careersMenu a tıkla
+3-career page in acıldıgını kontrol et, burada locationTitle, teamTitle ve lifeAtInsiderTitle varlıgını kontrol et
+4-https://useinsider.com/careers/quality-assurance/ sayfasına git ve title kontrol et. career gecmesi yeterli
+5-seeAllQAJobsButton ın varlıgını kontrol et ve ardından tıkla
+6-7-locationFilter -> Istanbul, Turkey ve departmentFilter -> Quality Assurance secimini yap, bunları 2 adımda da yapabilirsin
+8-openPositionInfoBox geldigini kontrol et, ve hover yap
+9-viewRoleButton butonunun geldigini kontrol et ve tıkla
+10-Farklı sekmede Lever sitesine yönlendigini kontrol et
